@@ -1,0 +1,43 @@
+{
+  "name": "Gemini Edit Advanced 2K",
+  "attempt": 5,
+  "ai": "gemini",
+  "type": "edit_advanced",
+  "model": "gemini-3-pro-image-preview",
+  "tokenUsed": 3066,
+  "promptTokens": 1554,
+  "outputTextTokens": 219,
+  "outputImageTokens": 1120,
+  "thoughtsTokens": 219,
+  "toolUsePromptTokens": 0,
+  "typeToken": "real",
+  "costUsd": 0.14013599999999998,
+  "costBreakdownUsd": {
+    "input": 0.003108,
+    "outputText": 0.002628,
+    "outputImage": 0.1344
+  },
+  "result": "https://res.cloudinary.com/dudo4q4je/image/upload/v1766825061/ojp3uarg1p6kjkhjj6ks.webp",
+  "usageMetadata": {
+    "promptTokenCount": 1554,
+    "candidatesTokenCount": 1293,
+    "totalTokenCount": 3066,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 780
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 774
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1120
+      }
+    ],
+    "thoughtsTokenCount": 219
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Gemini Full Advanced 1K",
+  "attempt": 2,
+  "ai": "gemini",
+  "type": "full_advanced",
+  "model": "gemini-3-pro-image-preview",
+  "tokenUsed": 3766,
+  "promptTokens": 2063,
+  "outputTextTokens": 274,
+  "outputImageTokens": 1120,
+  "thoughtsTokens": 274,
+  "toolUsePromptTokens": 0,
+  "typeToken": "real",
+  "costUsd": 0.141814,
+  "costBreakdownUsd": {
+    "input": 0.004126,
+    "outputText": 0.003288,
+    "outputImage": 0.1344
+  },
+  "result": "https://res.cloudinary.com/dudo4q4je/image/upload/v1766823820/wbbozyd1bkkghtgg3ofw.webp",
+  "usageMetadata": {
+    "promptTokenCount": 2063,
+    "candidatesTokenCount": 1429,
+    "totalTokenCount": 3766,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1289
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 774
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1120
+      }
+    ],
+    "thoughtsTokenCount": 274
+  }
+}

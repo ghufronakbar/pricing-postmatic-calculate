@@ -1,0 +1,37 @@
+{
+  "name": "Gemini Caption",
+  "attempt": 3,
+  "ai": "gemini",
+  "type": "caption",
+  "model": "gemini-2.5-flash",
+  "tokenUsed": 3034,
+  "promptTokens": 990,
+  "outputTextTokens": 2044,
+  "outputImageTokens": 0,
+  "thoughtsTokens": 1965,
+  "toolUsePromptTokens": 0,
+  "typeToken": "real",
+  "costUsd": 0.005407,
+  "costBreakdownUsd": {
+    "input": 0.000297,
+    "outputText": 0.00511,
+    "outputImage": 0
+  },
+  "result": "Siap-siap ketagihan dengan Paket Ayam Bakar Rempah dari Hara Chicken! Nikmati sensasi pedas dan aroma menggoda yang bikin selera makan langsung naik. Hanya 20K, kamu sudah dapat ayam bakar lezat dengan nasi, salad segar, dan FREE FamiCafé Iced Tea untuk pengalaman \"Rasa Rumahan\" yang sempurna. Pesan sekarang",
+  "usageMetadata": {
+    "promptTokenCount": 990,
+    "candidatesTokenCount": 79,
+    "totalTokenCount": 3034,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 732
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 258
+      }
+    ],
+    "thoughtsTokenCount": 1965
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Gemini RSS Advanced 2K",
+  "attempt": 1,
+  "ai": "gemini",
+  "type": "rss_advanced",
+  "model": "gemini-3-pro-image-preview",
+  "tokenUsed": 4456,
+  "promptTokens": 2774,
+  "outputTextTokens": 337,
+  "outputImageTokens": 1120,
+  "thoughtsTokens": 337,
+  "toolUsePromptTokens": 0,
+  "typeToken": "real",
+  "costUsd": 0.14399199999999998,
+  "costBreakdownUsd": {
+    "input": 0.005548,
+    "outputText": 0.004044,
+    "outputImage": 0.1344
+  },
+  "result": "https://res.cloudinary.com/dudo4q4je/image/upload/v1766823586/mixgb1njh9bcvlaoca89.webp",
+  "usageMetadata": {
+    "promptTokenCount": 2774,
+    "candidatesTokenCount": 1345,
+    "totalTokenCount": 4456,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1742
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1032
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1120
+      }
+    ],
+    "thoughtsTokenCount": 337
+  }
+}

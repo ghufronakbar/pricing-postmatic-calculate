@@ -1,0 +1,37 @@
+{
+  "name": "Gemini Caption",
+  "attempt": 4,
+  "ai": "gemini",
+  "type": "caption",
+  "model": "gemini-2.5-flash",
+  "tokenUsed": 3034,
+  "promptTokens": 990,
+  "outputTextTokens": 2044,
+  "outputImageTokens": 0,
+  "thoughtsTokens": 1965,
+  "toolUsePromptTokens": 0,
+  "typeToken": "real",
+  "costUsd": 0.005407,
+  "costBreakdownUsd": {
+    "input": 0.000297,
+    "outputText": 0.00511,
+    "outputImage": 0
+  },
+  "result": "Sensasi pedas dan aroma menggoda dari Paket Ayam Bakar Rempah Hara Chicken siap manjakan lidahmu! Nikmati kelezatan ayam bakar bumbu rumahan yang empuk, lengkap dengan nasi, lalapan segar, dan GRATIS minuman FamiCafé, hanya 20K. Pilihan pas untuk hidangan praktis dan lezat kapan saja. Yuk, pesan",
+  "usageMetadata": {
+    "promptTokenCount": 990,
+    "candidatesTokenCount": 79,
+    "totalTokenCount": 3034,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 732
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 258
+      }
+    ],
+    "thoughtsTokenCount": 1965
+  }
+}

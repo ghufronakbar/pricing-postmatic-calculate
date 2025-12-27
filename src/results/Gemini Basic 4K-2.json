@@ -1,0 +1,43 @@
+{
+  "name": "Gemini Basic 4K",
+  "attempt": 2,
+  "ai": "gemini",
+  "type": "basic",
+  "model": "gemini-3-pro-image-preview",
+  "tokenUsed": 3862,
+  "promptTokens": 1410,
+  "outputTextTokens": 229,
+  "outputImageTokens": 2000,
+  "thoughtsTokens": 229,
+  "toolUsePromptTokens": 0,
+  "typeToken": "real",
+  "costUsd": 0.24556799999999998,
+  "costBreakdownUsd": {
+    "input": 0.00282,
+    "outputText": 0.002748,
+    "outputImage": 0.24
+  },
+  "result": "https://res.cloudinary.com/dudo4q4je/image/upload/v1766823863/hliwbtgqx0zqeu82bfd1.webp",
+  "usageMetadata": {
+    "promptTokenCount": 1410,
+    "candidatesTokenCount": 2223,
+    "totalTokenCount": 3862,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 894
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 516
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 2000
+      }
+    ],
+    "thoughtsTokenCount": 229
+  }
+}

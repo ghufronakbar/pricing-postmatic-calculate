@@ -1,0 +1,43 @@
+{
+  "name": "Gemini Edit 1K",
+  "attempt": 4,
+  "ai": "gemini",
+  "type": "edit",
+  "model": "gemini-3-pro-image-preview",
+  "tokenUsed": 2385,
+  "promptTokens": 934,
+  "outputTextTokens": 174,
+  "outputImageTokens": 1120,
+  "thoughtsTokens": 174,
+  "toolUsePromptTokens": 0,
+  "typeToken": "real",
+  "costUsd": 0.13835599999999998,
+  "costBreakdownUsd": {
+    "input": 0.001868,
+    "outputText": 0.002088,
+    "outputImage": 0.1344
+  },
+  "result": "https://res.cloudinary.com/dudo4q4je/image/upload/v1766824632/ou7dskpdeivol9jlre2k.webp",
+  "usageMetadata": {
+    "promptTokenCount": 934,
+    "candidatesTokenCount": 1277,
+    "totalTokenCount": 2385,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 418
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 516
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1120
+      }
+    ],
+    "thoughtsTokenCount": 174
+  }
+}

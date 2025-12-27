@@ -1,0 +1,48 @@
+// {
+    //     name: "OpenAI Basic",
+    //     ai: "openai",
+    //     type: "basic",
+    //     resolution: null,
+    // },
+    // {
+    //     name: "OpenAI Full Advanced",
+    //     ai: "openai",
+    //     type: "full_advanced",
+    //     resolution: null,
+    // },
+    // {
+    //     name: "OpenAI RSS",
+    //     ai: "openai",
+    //     type: "rss",
+    //     resolution: null,
+    // },
+    // {
+    //     name: "OpenAI RSS Advanced",
+    //     ai: "openai",
+    //     type: "rss_advanced",
+    //     resolution: null,
+    // },
+    // {
+    //     name: "OpenAI Edit",
+    //     ai: "openai",
+    //     type: "edit",
+    //     resolution: null,
+    // },
+    // {
+    //     name: "OpenAI Edit Advanced",
+    //     ai: "openai",
+    //     type: "edit_advanced",
+    //     resolution: null,
+    // },
+    // {
+    //     name: "OpenAI Mask",
+    //     ai: "openai",
+    //     type: "mask",
+    //     resolution: null,
+    // },
+    // {
+    //     name: "OpenAI Caption",
+    //     ai: "openai",
+    //     type: "caption",
+    //     resolution: null,
+    // }
